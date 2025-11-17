@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: hu_HU\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML termékoldal szinkronizálása"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML termékoldal és attribútumok szinkronizálása"
+
+msgid "General"
+msgstr "Általános"
+
+msgid "Languages"
+msgstr "Nyelvek"
+
+msgid "Incoming media"
+msgstr "Beérkező média"
+
+msgid "Appearance"
+msgstr "Megjelenés"
+
+msgid "Specs zebra gray"
+msgstr "Specifikációk zebracsík szürkéje"
+
+msgid "Status"
+msgstr "Állapot"
+
+msgid "API Token (Bearer)"
+msgstr "API-token (Bearer)"
+
+msgid "Log level"
+msgstr "Naplózás szintje"
+
+msgid "Module control language"
+msgstr "Modul vezérlési nyelve"
+
+msgid "Create short description"
+msgstr "Rövid leírás létrehozása"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Videók lokalizálása is (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Specifikációk letöltése (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Fő termékképek letöltése (az első miniatűr kiemeltként)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Fő termékkép letöltése (az első miniatűr kiemeltként)"
+
+msgid "Settings"
+msgstr "Beállítások"
+
+msgid "Usage"
+msgstr "Használat"
+
+msgid "Turns the module on/off."
+msgstr "A modult ki-/bekapcsolja."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Sorosításra és token-ellenőrzésre szolgál. Helyben tárolódik a WP-ben."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Válaszd ki a bővítmény naplózásának részletességét."
+
+msgid "Webhook endpoint"
+msgstr "Webhook végpont"
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Copied"
+msgstr "Másolva"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Ezt az URL-t add meg a szolgáltatásnak a frissítések fogadásához."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Válaszd ki a modul vezérlési nyelvét és azokat az áruháznyelveket, amelyeket a bejövő frissítések elfogadnak."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Médialokalizálási beállítások a beérkező HTML-hez."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "A modul logikájának és alapértelmezett leképezésének felületi nyelve."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Csak akkor engedélyezd, ha a tárhely szolgáltatód engedi a videófájlok tárolását."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Előre renderelhető specifikációs HTML elfogadása és tárolása."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Ha vannak miniatűrök, az első legyen kiemelt, a többi a galériában."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Válaszd ki a Specifikációk fül sávos soraihoz használt világosszürkét."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "A szolgáltatást kéri, hogy a legfontosabb jellemzőkből készítsen rövid leírást."
+
+msgid "Tokens left"
+msgstr "Hátralévő tokenek"
+
+msgid "Buy tokens"
+msgstr "Tokenek vásárlása"
+
+msgid "Refresh"
+msgstr "Frissítés"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "A webhelyről elküldött legutóbbi 100 kérés."
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Product"
+msgstr "Termék"
+
+msgid "Server Product"
+msgstr "Szervertermék"
+
+msgid "Language"
+msgstr "Nyelv"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Még nincs kérés."
+
+msgid "Delivered"
+msgstr "Kézbesítve"
+
+msgid "Processing"
+msgstr "Feldolgozás alatt"
+
+msgid "Failed"
+msgstr "Sikertelen"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Eszköz szerinti leírások (PC / Mobil) és letöltő"
+
+msgid "Enable PC/Responsive description override"
+msgstr "PC/reszponzív leírás felülírásának engedélyezése"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Tipp: add a termék URL-jéhez a ?force_device=pc paramétert a PC-változat előnézetéhez."
+
+msgid "Enable Mobile description override"
+msgstr "Mobil leírás felülírásának engedélyezése"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Tipp: add a termék URL-jéhez a ?force_device=mobile paramétert a mobil változat előnézetéhez."
+
+msgid "Specifications (HTML)"
+msgstr "Specifikációk (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Specifikációk fül felülírásának engedélyezése"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Készíts vagy illessz be táblázatot. A zebracsíkozás automatikusan alkalmazásra kerül a termékoldalon."
+
+msgid "Download description from <COT>"
+msgstr "Leírás letöltése a <COT> szolgáltatásból"
+
+msgid "Search product"
+msgstr "Termék keresése"
+
+msgid "Type name of product"
+msgstr "Írd be a termék nevét"
+
+msgid "Pick a product from suggestions"
+msgstr "Válassz terméket a javaslatokból"
+
+msgid "What to download"
+msgstr "Mit töltsünk le"
+
+msgid "Short description"
+msgstr "Rövid leírás"
+
+msgid "Images/Thumbs"
+msgstr "Képek/Miniatűrök"
+
+msgid "Download description"
+msgstr "Leírás letöltése"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Engedélyezd a modult és állítsd be az API tokent a beállításokban."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Kérést küld Bearer API tokennel a content.original.trading címre."
+
+msgid "Sending request…"
+msgstr "Kérés küldése…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "A kérés elfogadva. A leírás a feldolgozás után frissül."
+
+msgid "Error sending request."
+msgstr "Hiba a kérés küldésekor."
+
+msgid "Could not connect to service."
+msgstr "Nem sikerült kapcsolódni a szolgáltatáshoz."
+
+msgid "Specifications"
+msgstr "Specifikációk"
+
+msgid "Enabled"
+msgstr "Engedélyezve"

@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: pt_PT\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Sincronização da Página de Produto HTML"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Sincronização da Página de Produto HTML e Atributos"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "Languages"
+msgstr "Idiomas"
+
+msgid "Incoming media"
+msgstr "Multimédia recebida"
+
+msgid "Appearance"
+msgstr "Aspeto"
+
+msgid "Specs zebra gray"
+msgstr "Cinzento das linhas zebra nas especificações"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "API Token (Bearer)"
+msgstr "Token da API (Bearer)"
+
+msgid "Log level"
+msgstr "Nível de registo"
+
+msgid "Module control language"
+msgstr "Idioma de controlo do módulo"
+
+msgid "Create short description"
+msgstr "Criar descrição breve"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Também localizar vídeos (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Transferir Especificações (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Transferir imagens principais do produto (definir a primeira miniatura como destacada)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Transferir imagem principal do produto (primeira miniatura como destacada)"
+
+msgid "Settings"
+msgstr "Definições"
+
+msgid "Usage"
+msgstr "Utilização"
+
+msgid "Turns the module on/off."
+msgstr "Ativa/desativa o módulo."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Usado para enfileirar e verificar tokens. Guardado localmente no WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Escolha o nível de detalhe dos registos do plugin."
+
+msgid "Webhook endpoint"
+msgstr "Endpoint do webhook"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Forneça este URL ao serviço para receber atualizações."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Selecione o idioma de controlo do módulo e quais os idiomas da loja aceites nas atualizações recebidas."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Opções de localização de multimédia para o HTML recebido."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Idioma da interface para a lógica do módulo e mapeamento predefinido."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Ative apenas se a sua hospedagem permitir armazenar ficheiros de vídeo."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Aceitar e guardar HTML de especificações pronto a apresentar."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Quando existirem miniaturas, definir a primeira como destacada e as restantes na galeria."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Escolha o tom de cinzento usado nas linhas zebra na aba Especificações."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Isto pedirá ao serviço para gerar uma descrição breve a partir das características mais importantes do produto."
+
+msgid "Tokens left"
+msgstr "Tokens disponíveis"
+
+msgid "Buy tokens"
+msgstr "Comprar tokens"
+
+msgid "Refresh"
+msgstr "Atualizar"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Últimos 100 pedidos enviados deste site."
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Product"
+msgstr "Produto"
+
+msgid "Server Product"
+msgstr "Produto no servidor"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Ainda não existem pedidos."
+
+msgid "Delivered"
+msgstr "Entregue"
+
+msgid "Processing"
+msgstr "A processar"
+
+msgid "Failed"
+msgstr "Falhou"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Descrições por dispositivo (PC/Móvel) e carregador"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Ativar substituição da descrição para PC/Responsivo"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Dica: adicione ?force_device=pc ao URL do produto para pré-visualizar a variante PC."
+
+msgid "Enable Mobile description override"
+msgstr "Ativar substituição da descrição para Móvel"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Dica: adicione ?force_device=mobile ao URL do produto para pré-visualizar a variante móvel."
+
+msgid "Specifications (HTML)"
+msgstr "Especificações (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Ativar substituição da aba Especificações"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Crie/cole uma tabela. O estilo «zebra» é aplicado automaticamente na página do produto."
+
+msgid "Download description from <COT>"
+msgstr "Transferir descrição de <COT>"
+
+msgid "Search product"
+msgstr "Procurar produto"
+
+msgid "Type name of product"
+msgstr "Escreva o nome do produto"
+
+msgid "Pick a product from suggestions"
+msgstr "Escolha um produto das sugestões"
+
+msgid "What to download"
+msgstr "O que transferir"
+
+msgid "Short description"
+msgstr "Descrição breve"
+
+msgid "Images/Thumbs"
+msgstr "Imagens/Miniaturas"
+
+msgid "Download description"
+msgstr "Transferir descrição"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Ative o módulo e defina o token da API nas definições."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Envia um pedido com o token Bearer da API para content.original.trading."
+
+msgid "Sending request…"
+msgstr "A enviar pedido…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Pedido aceite. A descrição será atualizada após o processamento."
+
+msgid "Error sending request."
+msgstr "Erro ao enviar o pedido."
+
+msgid "Could not connect to service."
+msgstr "Não foi possível ligar ao serviço."
+
+msgid "Specifications"
+msgstr "Especificações"
+
+msgid "Enabled"
+msgstr "Ativado"

@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: sk_SK\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1)?0:((n>=2 && n<=4)?1:2);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Synchronizácia HTML stránky produktu"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Synchronizácia HTML stránky produktu a atribútov"
+
+msgid "General"
+msgstr "Všeobecné"
+
+msgid "Languages"
+msgstr "Jazyky"
+
+msgid "Incoming media"
+msgstr "Prichádzajúce médiá"
+
+msgid "Appearance"
+msgstr "Vzhľad"
+
+msgid "Specs zebra gray"
+msgstr "Sivá „zebra“ pre špecifikácie"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "API Token (Bearer)"
+msgstr "API token (Bearer)"
+
+msgid "Log level"
+msgstr "Úroveň logovania"
+
+msgid "Module control language"
+msgstr "Riadiaci jazyk modulu"
+
+msgid "Create short description"
+msgstr "Vytvoriť krátky popis"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokalizovať aj videá (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Stiahnuť špecifikácie (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Stiahnuť hlavné obrázky produktu (prvú miniatúru nastaviť ako hlavnú)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Stiahnuť hlavný obrázok produktu (prvá miniatúra ako hlavná)"
+
+msgid "Settings"
+msgstr "Nastavenia"
+
+msgid "Usage"
+msgstr "Použitie"
+
+msgid "Turns the module on/off."
+msgstr "Zapne/vypne modul."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Používa sa na zaraďovanie do fronty a kontrolu tokenu. Uložené lokálne vo WordPress."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Zvoľte, aké podrobné majú byť logy zásuvného modulu."
+
+msgid "Webhook endpoint"
+msgstr "Koncový bod webhooku"
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Copied"
+msgstr "Skopírované"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Poskytnite túto URL službe na prijímanie aktualizácií."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Vyberte riadiaci jazyk modulu a ktoré jazyky obchodu sa akceptujú v prichádzajúcich aktualizáciách."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Voľby lokalizácie médií pre prichádzajúci HTML."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Jazyk rozhrania pre logiku modulu a predvolené mapovanie."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Povoľte iba vtedy, ak váš hosting umožňuje ukladanie video súborov."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Prijať a uložiť HTML špecifikácií pripravené na zobrazenie."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Ak sú k dispozícii miniatúry, nastaví sa prvá ako hlavná a ostatné do galérie."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Zvoľte svetlosivú farbu použitú pre „zebra“ riadky na karte Špecifikácie."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Požiada službu o vygenerovanie krátkeho popisu z najdôležitejších vlastností produktu."
+
+msgid "Tokens left"
+msgstr "Zostávajúce tokeny"
+
+msgid "Buy tokens"
+msgstr "Kúpiť tokeny"
+
+msgid "Refresh"
+msgstr "Obnoviť"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Posledných 100 požiadaviek odoslaných z tohto webu."
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Server Product"
+msgstr "Produkt na serveri"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Zatiaľ žiadne požiadavky."
+
+msgid "Delivered"
+msgstr "Doručené"
+
+msgid "Processing"
+msgstr "Spracúva sa"
+
+msgid "Failed"
+msgstr "Zlyhalo"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Popisy pre zariadenia (PC/mobil) a sťahovanie"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Povoliť nahradenie popisu pre PC/responzívne"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Tip: pridajte ?force_device=pc do URL produktu na náhľad verzie pre PC."
+
+msgid "Enable Mobile description override"
+msgstr "Povoliť nahradenie popisu pre mobil"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Tip: pridajte ?force_device=mobile do URL produktu na náhľad mobilnej verzie."
+
+msgid "Specifications (HTML)"
+msgstr "Špecifikácie (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Povoliť nahradenie karty Špecifikácie"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Vytvorte/vložte tabuľku. Pruhovanie („zebra“) sa na stránke produktu použije automaticky."
+
+msgid "Download description from <COT>"
+msgstr "Stiahnuť popis z <COT>"
+
+msgid "Search product"
+msgstr "Hľadať produkt"
+
+msgid "Type name of product"
+msgstr "Zadajte názov produktu"
+
+msgid "Pick a product from suggestions"
+msgstr "Vyberte produkt z návrhov"
+
+msgid "What to download"
+msgstr "Čo stiahnuť"
+
+msgid "Short description"
+msgstr "Krátky popis"
+
+msgid "Images/Thumbs"
+msgstr "Obrázky/Miniatúry"
+
+msgid "Download description"
+msgstr "Stiahnuť popis"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Povoľte modul a nastavte API token v nastaveniach."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Odošle požiadavku s Bearer API tokenom na content.original.trading."
+
+msgid "Sending request…"
+msgstr "Odosiela sa požiadavka…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Požiadavka prijatá. Popis sa aktualizuje po spracovaní."
+
+msgid "Error sending request."
+msgstr "Chyba pri odosielaní požiadavky."
+
+msgid "Could not connect to service."
+msgstr "Nepodarilo sa pripojiť k službe."
+
+msgid "Specifications"
+msgstr "Špecifikácie"
+
+msgid "Enabled"
+msgstr "Povolené"

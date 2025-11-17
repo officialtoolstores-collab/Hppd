@@ -1,0 +1,219 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: en_US\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML Product Page SYNC"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML Product Page & Attributes Sync"
+
+msgid "General"
+msgstr "General"
+
+msgid "Languages"
+msgstr "Languages"
+
+msgid "Incoming media"
+msgstr "Incoming media"
+
+msgid "Appearance"
+msgstr "Appearance"
+
+msgid "Specs zebra gray"
+msgstr "Specs zebra gray"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "API Token (Bearer)"
+msgstr "API Token (Bearer)"
+
+msgid "Log level"
+msgstr "Log level"
+
+msgid "Module control language"
+msgstr "Module control language"
+
+msgid "Create short description"
+msgstr "Create short description"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Also localize videos (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Download Specifications (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Download main product images (Set the first thumb as featured)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Download main product image (first thumb as featured)"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Usage"
+msgstr "Usage"
+
+msgid "Turns the module on/off."
+msgstr "Turns the module on/off."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Used for queueing and token checks. Stored locally in WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Choose how verbose the plugin logs should be."
+
+msgid "Webhook endpoint"
+msgstr "Webhook endpoint"
+
+msgid "Copy"
+msgstr "Copy"
+
+msgid "Copied"
+msgstr "Copied"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Provide this URL to the service to receive updates."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "UI language for the module logic & default mapping."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Media localization options for incoming HTML."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Enable only if your hosting allows storing video files."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Accept and store ready-to-render specifications HTML."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "When thumbs are provided, set the first as featured and others in gallery."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Choose the light gray color used for zebra rows in the Specifications tab."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "This will ask the service to generate a short description from the most important product features."
+
+msgid "Tokens left"
+msgstr "Tokens left"
+
+msgid "Buy tokens"
+msgstr "Buy tokens"
+
+msgid "Refresh"
+msgstr "Refresh"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Latest 100 requests sent from this site."
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Product"
+msgstr "Product"
+
+msgid "Server Product"
+msgstr "Server Product"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "No requests yet."
+
+msgid "Delivered"
+msgstr "Delivered"
+
+msgid "Processing"
+msgstr "Processing"
+
+msgid "Failed"
+msgstr "Failed"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Device Descriptions (PC / Mobile) & Loader"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Enable PC/Responsive description override"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Tip: add ?force_device=pc to product URL to preview PC variant."
+
+msgid "Enable Mobile description override"
+msgstr "Enable Mobile description override"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+
+msgid "Specifications (HTML)"
+msgstr "Specifications (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Enable Specifications tab override"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Build/paste a table. Zebra styling is applied automatically on the product page."
+
+msgid "Download description from <COT>"
+msgstr "Download description from <COT>"
+
+msgid "Search product"
+msgstr "Search product"
+
+msgid "Type name of product"
+msgstr "Type name of product"
+
+msgid "Pick a product from suggestions"
+msgstr "Pick a product from suggestions"
+
+msgid "What to download"
+msgstr "What to download"
+
+msgid "Short description"
+msgstr "Short description"
+
+msgid "Images/Thumbs"
+msgstr "Images/Thumbs"
+
+msgid "Download description"
+msgstr "Download description"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Enable module and set API Token in settings."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Sends a request with Bearer API token to content.original.trading."
+
+msgid "Sending request…"
+msgstr "Sending request…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Request accepted. Description will update after processing."
+
+msgid "Error sending request."
+msgstr "Error sending request."
+
+msgid "Could not connect to service."
+msgstr "Could not connect to service."
+
+msgid "Specifications"
+msgstr "Specifications"
+
+msgid "Enabled"
+msgstr "Enabled"

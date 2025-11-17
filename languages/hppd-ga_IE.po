@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: ga_IE\n"
+"Language: ga_IE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=5; plural=(n==1?0:n==2?1:n<7?2:n<11?3:4);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Sioncrónú Leathanach Táirge HTML"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Sioncrónú Leathanaigh Táirge HTML & Tréithe"
+
+msgid "General"
+msgstr "Ginearálta"
+
+msgid "Languages"
+msgstr "Teangacha"
+
+msgid "Incoming media"
+msgstr "Meáin isteach"
+
+msgid "Appearance"
+msgstr "Cuma"
+
+msgid "Specs zebra gray"
+msgstr "Liath zéabrach na Sonraíochtaí"
+
+msgid "Status"
+msgstr "Stádas"
+
+msgid "API Token (Bearer)"
+msgstr "Comhartha API (Bearer)"
+
+msgid "Log level"
+msgstr "Leibhéal logála"
+
+msgid "Module control language"
+msgstr "Teanga rialaithe an mhodúil"
+
+msgid "Create short description"
+msgstr "Cruthaigh cur síos gairid"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Aitiúlaigh físeáin freisin (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Íosluchtaigh Sonraíochtaí (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Íosluchtaigh príomhíomhánna an táirge (socraigh an chéad mhionsíomhá mar íomhá feiceálach)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Íosluchtaigh príomhíomhá an táirge (an chéad mhionsíomhá mar íomhá feiceálach)"
+
+msgid "Settings"
+msgstr "Socruithe"
+
+msgid "Usage"
+msgstr "Úsáid"
+
+msgid "Turns the module on/off."
+msgstr "Casann sé an modúl air/ás."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Úsáidte do scuaineáil agus seiceáil comharthaí. Stóráilte go háitiúil i WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Roghnaigh cé chomh mionsonraithe ba chóir do logaí an bhreiseáin a bheith."
+
+msgid "Webhook endpoint"
+msgstr "Críochphointe webhook"
+
+msgid "Copy"
+msgstr "Cóipeáil"
+
+msgid "Copied"
+msgstr "Cóipeáladh"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Tabhair an URL seo don tseirbhís chun nuashonruithe a fháil."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Roghnaigh teanga rialaithe an mhodúil agus cé na teangacha siopa a nglactar leo in nuashonruithe isteach."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Roghanna d’aitiú meán do HTML isteach."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Teanga an chomhéadain do loighic an mhodúil agus don mhapáil réamhshocraithe."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Cumasaigh ach amháin má cheadaíonn d’óstáil comhaid físe a stóráil."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Glac le HTML na sonraíochtaí réidh le rindreáil agus stóráil é."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Nuair a sholáthraítear mionsíomhánna, socraigh an chéad cheann mar íomhá feiceálach agus cuir na cinn eile sa ghailearaí."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Roghnaigh an dath liath éadrom a úsáidtear do rónna zéabra i gcluaisín na Sonraíochtaí."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Iarrfaidh sé seo ar an tseirbhís cur síos gairid a ghiniúint ó phríomhghnéithe an táirge."
+
+msgid "Tokens left"
+msgstr "Comharthaí fágtha"
+
+msgid "Buy tokens"
+msgstr "Ceannaigh comharthaí"
+
+msgid "Refresh"
+msgstr "Athnuaigh"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Na 100 iarratas is déanaí a seoladh ón suíomh seo."
+
+msgid "Date"
+msgstr "Dáta"
+
+msgid "Product"
+msgstr "Táirge"
+
+msgid "Server Product"
+msgstr "Táirge ar an bhfreastalaí"
+
+msgid "Language"
+msgstr "Teanga"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Níl aon iarratais go fóill."
+
+msgid "Delivered"
+msgstr "Seachadta"
+
+msgid "Processing"
+msgstr "Á phróiseáil"
+
+msgid "Failed"
+msgstr "Teipthe"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Cur Síos de réir Gléis (PC / Soghluaiste) & Luchtóir"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Cumasaigh forscríobh an chur síos PC/freagrúil"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Leid: cuir ?force_device=pc leis an URL táirge chun an leagan PC a réamhamharc."
+
+msgid "Enable Mobile description override"
+msgstr "Cumasaigh forscríobh an chur síos soghluaiste"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Leid: cuir ?force_device=mobile leis an URL táirge chun an leagan soghluaiste a réamhamharc."
+
+msgid "Specifications (HTML)"
+msgstr "Sonraíochtaí (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Cumasaigh forscríobh chluaisín na Sonraíochtaí"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Tóg nó greamaigh tábla. Cuirtear stíl zéabra i bhfeidhm go huathoibríoch ar an leathanach táirge."
+
+msgid "Download description from <COT>"
+msgstr "Íosluchtaigh cur síos ó <COT>"
+
+msgid "Search product"
+msgstr "Cuardaigh táirge"
+
+msgid "Type name of product"
+msgstr "Clóscríobh ainm an táirge"
+
+msgid "Pick a product from suggestions"
+msgstr "Roghnaigh táirge as na moltaí"
+
+msgid "What to download"
+msgstr "Cad atá le híoslódáil"
+
+msgid "Short description"
+msgstr "Cur síos gairid"
+
+msgid "Images/Thumbs"
+msgstr "Íomhánna/Mionsíomhánna"
+
+msgid "Download description"
+msgstr "Íosluchtaigh cur síos"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Cumasaigh an modúl agus socraigh Comhartha API sna socruithe."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Seolann sé iarratas le comhartha API Bearer chuig content.original.trading."
+
+msgid "Sending request…"
+msgstr "Iarratas á sheoladh…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Glacadh leis an iarratas. Nuashonrófar an cur síos tar éis an phróiseála."
+
+msgid "Error sending request."
+msgstr "Earráid agus an t-iarratas á sheoladh."
+
+msgid "Could not connect to service."
+msgstr "Níorbh fhéidir ceangal leis an tseirbhís."
+
+msgid "Specifications"
+msgstr "Sonraíochtaí"
+
+msgid "Enabled"
+msgstr "Cumasaithe"

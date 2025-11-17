@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: bg_BG\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Синхронизиране на HTML страница на продукт"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Синхронизиране на HTML страница и атрибути на продукт"
+
+msgid "General"
+msgstr "Общи"
+
+msgid "Languages"
+msgstr "Езици"
+
+msgid "Incoming media"
+msgstr "Входящи медии"
+
+msgid "Appearance"
+msgstr "Външен вид"
+
+msgid "Specs zebra gray"
+msgstr "Сив цвят на редуването (спецификации)"
+
+msgid "Status"
+msgstr "Състояние"
+
+msgid "API Token (Bearer)"
+msgstr "API токен (Bearer)"
+
+msgid "Log level"
+msgstr "Ниво на журналите"
+
+msgid "Module control language"
+msgstr "Език на управление на модула"
+
+msgid "Create short description"
+msgstr "Създай кратко описание"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Локализирай и видеа (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Изтегли спецификации (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Изтегли основните изображения (първата миниатюра като водеща)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Изтегляне на основно изображение на продукта (първата миниатюра като водеща)"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Usage"
+msgstr "Използване"
+
+msgid "Turns the module on/off."
+msgstr "Включва/изключва модула."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Използва се за опашката и проверка на токени. Съхранява се локално в WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Изберете подробността на журналите на плъгина."
+
+msgid "Webhook endpoint"
+msgstr "Крайна точка на webhook"
+
+msgid "Copy"
+msgstr "Копирай"
+
+msgid "Copied"
+msgstr "Копирано"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Дайте този URL на услугата, за да получавате актуализации."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Изберете езика за управление на модула и кои езици на магазина се приемат във входящите актуализации."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Опции за локализиране на медии във входящ HTML."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Език на интерфейса за логиката на модула и подразбиращото се съпоставяне."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Активирайте само ако хостингът позволява съхраняване на видео файлове."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Приемай и съхранявай HTML на спецификации, готов за визуализиране."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Ако има миниатюри, направи първата водеща, а останалите — в галерията."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Изберете светлосивия цвят за редуващите се редове в раздел „Спецификации“."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Ще поиска от услугата да генерира кратко описание от най-важните характеристики."
+
+msgid "Tokens left"
+msgstr "Оставащи токени"
+
+msgid "Buy tokens"
+msgstr "Купи токени"
+
+msgid "Refresh"
+msgstr "Опресни"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Последните 100 заявки, изпратени от този сайт."
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Product"
+msgstr "Продукт"
+
+msgid "Server Product"
+msgstr "Продукт на сървъра"
+
+msgid "Language"
+msgstr "Език"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Все още няма заявки."
+
+msgid "Delivered"
+msgstr "Доставено"
+
+msgid "Processing"
+msgstr "Обработка"
+
+msgid "Failed"
+msgstr "Неуспешно"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Описания за устройства (PC/мобилно) и зареждач"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Активирай подмяна на описанието за PC/респонсив"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Съвет: добавете ?force_device=pc към URL на продукта за преглед на PC варианта."
+
+msgid "Enable Mobile description override"
+msgstr "Активирай подмяна на описанието за мобилно"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Съвет: добавете ?force_device=mobile към URL на продукта за преглед на мобилния вариант."
+
+msgid "Specifications (HTML)"
+msgstr "Спецификации (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Активирай подмяна на раздел „Спецификации“"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Създайте/поставете таблица. Редуването на редове се прилага автоматично на страницата на продукта."
+
+msgid "Download description from <COT>"
+msgstr "Изтегли описание от <COT>"
+
+msgid "Search product"
+msgstr "Търсене на продукт"
+
+msgid "Type name of product"
+msgstr "Въведете име на продукта"
+
+msgid "Pick a product from suggestions"
+msgstr "Изберете продукт от предложенията"
+
+msgid "What to download"
+msgstr "Какво да се изтегли"
+
+msgid "Short description"
+msgstr "Кратко описание"
+
+msgid "Images/Thumbs"
+msgstr "Изображения/миниатюри"
+
+msgid "Download description"
+msgstr "Изтегли описание"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Активирайте модула и задайте API токен в настройките."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Изпраща заявка с Bearer API токен към content.original.trading."
+
+msgid "Sending request…"
+msgstr "Изпращане на заявка…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Заявката е приета. Описанието ще се обнови след обработка."
+
+msgid "Error sending request."
+msgstr "Грешка при изпращане на заявката."
+
+msgid "Could not connect to service."
+msgstr "Неуспешна връзка с услугата."
+
+msgid "Specifications"
+msgstr "Спецификации"
+
+msgid "Enabled"
+msgstr "Активирано"

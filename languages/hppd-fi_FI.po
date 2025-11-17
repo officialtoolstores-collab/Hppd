@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: fi_FI\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML-tuotesivun synkronointi"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML-tuotesivun ja attribuuttien synkronointi"
+
+msgid "General"
+msgstr "Yleiset"
+
+msgid "Languages"
+msgstr "Kielet"
+
+msgid "Incoming media"
+msgstr "Saapuva media"
+
+msgid "Appearance"
+msgstr "Ulkoasu"
+
+msgid "Specs zebra gray"
+msgstr "Tekniset tiedot – raidotuksen harmaa"
+
+msgid "Status"
+msgstr "Tila"
+
+msgid "API Token (Bearer)"
+msgstr "API-tunnus (Bearer)"
+
+msgid "Log level"
+msgstr "Lokin taso"
+
+msgid "Module control language"
+msgstr "Moduulin ohjauskieli"
+
+msgid "Create short description"
+msgstr "Luo lyhyt kuvaus"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokaloi myös videot (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Lataa tekniset tiedot (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Lataa tuotteen pääkuvat (aseta ensimmäinen pikkukuva esittelykuvaksi)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Lataa tuotteen pääkuva (ensimmäinen pikkukuva esittelyksi)"
+
+msgid "Settings"
+msgstr "Asetukset"
+
+msgid "Usage"
+msgstr "Käyttö"
+
+msgid "Turns the module on/off."
+msgstr "Kytkee moduulin päälle/pois."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Käytetään jonotukseen ja tunnusten tarkistuksiin. Tallennetaan paikallisesti WordPressiin."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Valitse, kuinka yksityiskohtaisia lisäosan lokit ovat."
+
+msgid "Webhook endpoint"
+msgstr "Webhook-päätepiste"
+
+msgid "Copy"
+msgstr "Kopioi"
+
+msgid "Copied"
+msgstr "Kopioitu"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Anna tämä URL palvelulle päivitysten vastaanottamiseksi."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Valitse moduulin ohjauskieli ja mitkä kaupan kielet hyväksytään saapuvissa päivityksissä."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Median lokalointiasetukset saapuvalle HTML:lle."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Käyttöliittymän kieli moduulin logiikkaa ja oletusvastennusta varten."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Ota käyttöön vain, jos palvelintilasi sallii videotiedostojen tallentamisen."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Hyväksy ja tallenna renderöintivalmis teknisten tietojen HTML."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Kun pikkukuvia on saatavilla, aseta ensimmäinen esittelykuvaksi ja muut galleriaan."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Valitse vaaleanharmaa väri, jota käytetään raitariveihin Tekniset tiedot -välilehdellä."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Tämä pyytää palvelua luomaan lyhyen kuvauksen tärkeimmistä tuotteen ominaisuuksista."
+
+msgid "Tokens left"
+msgstr "Jäljellä olevat tokenit"
+
+msgid "Buy tokens"
+msgstr "Osta tokeneita"
+
+msgid "Refresh"
+msgstr "Päivitä"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Viimeiset 100 tästä sivustosta lähetettyä pyyntöä."
+
+msgid "Date"
+msgstr "Päivämäärä"
+
+msgid "Product"
+msgstr "Tuote"
+
+msgid "Server Product"
+msgstr "Palvelimen tuote"
+
+msgid "Language"
+msgstr "Kieli"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Ei vielä pyyntöjä."
+
+msgid "Delivered"
+msgstr "Toimitettu"
+
+msgid "Processing"
+msgstr "Käsittelyssä"
+
+msgid "Failed"
+msgstr "Epäonnistui"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Laitespesifiset kuvaukset (PC/mobiili) ja lataaja"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Käytä PC/responsiivisen kuvauksen korvausta"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Vinkki: lisää ?force_device=pc tuotteen URL-osoitteeseen esikatsellaksesi PC-version."
+
+msgid "Enable Mobile description override"
+msgstr "Käytä mobiilikuvauksen korvausta"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Vinkki: lisää ?force_device=mobile tuotteen URL-osoitteeseen esikatsellaksesi mobiiliversion."
+
+msgid "Specifications (HTML)"
+msgstr "Tekniset tiedot (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Käytä Tekniset tiedot -välilehden korvausta"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Luo/liitä taulukko. Raidallinen tyyli sovelletaan automaattisesti tuotesivulla."
+
+msgid "Download description from <COT>"
+msgstr "Lataa kuvaus palvelusta <COT>"
+
+msgid "Search product"
+msgstr "Hae tuotetta"
+
+msgid "Type name of product"
+msgstr "Kirjoita tuotteen nimi"
+
+msgid "Pick a product from suggestions"
+msgstr "Valitse tuote ehdotuksista"
+
+msgid "What to download"
+msgstr "Mitä ladataan"
+
+msgid "Short description"
+msgstr "Lyhyt kuvaus"
+
+msgid "Images/Thumbs"
+msgstr "Kuvat/pikkukuvat"
+
+msgid "Download description"
+msgstr "Lataa kuvaus"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Ota moduuli käyttöön ja aseta API-tunnus asetuksissa."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Lähettää pyynnön Bearer API -tunnuksella osoitteeseen content.original.trading."
+
+msgid "Sending request…"
+msgstr "Lähetetään pyyntöä…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Pyyntö hyväksytty. Kuvaus päivittyy käsittelyn jälkeen."
+
+msgid "Error sending request."
+msgstr "Virhe pyynnön lähetyksessä."
+
+msgid "Could not connect to service."
+msgstr "Palveluun ei saatu yhteyttä."
+
+msgid "Specifications"
+msgstr "Tekniset tiedot"
+
+msgid "Enabled"
+msgstr "Käytössä"

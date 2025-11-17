@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: hr_HR\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : (n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2));\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Sinkronizacija HTML stranice proizvoda"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Sinkronizacija HTML stranice proizvoda i atributa"
+
+msgid "General"
+msgstr "Općenito"
+
+msgid "Languages"
+msgstr "Jezici"
+
+msgid "Incoming media"
+msgstr "Dolazni mediji"
+
+msgid "Appearance"
+msgstr "Izgled"
+
+msgid "Specs zebra gray"
+msgstr "Siva zebra za specifikacije"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "API Token (Bearer)"
+msgstr "API token (Bearer)"
+
+msgid "Log level"
+msgstr "Razina logiranja"
+
+msgid "Module control language"
+msgstr "Jezik upravljanja modulom"
+
+msgid "Create short description"
+msgstr "Izradi kratki opis"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokaliziraj i videozapise (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Preuzmi specifikacije (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Preuzmi glavne slike proizvoda (postavi prvu minijaturu kao istaknutu)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Preuzmi glavnu sliku proizvoda (prva minijatura kao istaknuta)"
+
+msgid "Settings"
+msgstr "Postavke"
+
+msgid "Usage"
+msgstr "Korištenje"
+
+msgid "Turns the module on/off."
+msgstr "Uključuje/isključuje modul."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Koristi se za dodavanje u red i provjeru tokena. Pohranjuje se lokalno u WP-u."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Odaberite koliko detaljni trebaju biti zapisi dodatka."
+
+msgid "Webhook endpoint"
+msgstr "Krajnja točka webhooka"
+
+msgid "Copy"
+msgstr "Kopiraj"
+
+msgid "Copied"
+msgstr "Kopirano"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Dajte ovu URL adresu servisu kako biste primali ažuriranja."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Odaberite jezik upravljanja modulom i koje jezike trgovine prihvaćati u dolaznim ažuriranjima."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Opcije lokalizacije medija za dolazni HTML."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Jezik sučelja za logiku modula i zadano mapiranje."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Omogućite samo ako vaš hosting dopušta pohranu video datoteka."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Prihvati i pohrani HTML specifikacija spreman za prikaz."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Ako su dostupne minijature, prvu postavite kao istaknutu, a ostale u galeriju."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Odaberite svijetlosivu boju za zebra-redove na kartici Specifikacije."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Zatražit će od servisa da generira kratki opis iz najvažnijih značajki proizvoda."
+
+msgid "Tokens left"
+msgstr "Preostalih tokena"
+
+msgid "Buy tokens"
+msgstr "Kupi tokene"
+
+msgid "Refresh"
+msgstr "Osvježi"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Zadnjih 100 zahtjeva poslanih s ove stranice."
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Product"
+msgstr "Proizvod"
+
+msgid "Server Product"
+msgstr "Proizvod na poslužitelju"
+
+msgid "Language"
+msgstr "Jezik"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Još nema zahtjeva."
+
+msgid "Delivered"
+msgstr "Isporučeno"
+
+msgid "Processing"
+msgstr "Obrada u tijeku"
+
+msgid "Failed"
+msgstr "Neuspješno"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Opisi po uređaju (PC / Mobilni) i učitavač"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Omogući zamjenu PC/responzivnog opisa"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Savjet: dodajte ?force_device=pc u URL proizvoda za pregled PC varijante."
+
+msgid "Enable Mobile description override"
+msgstr "Omogući zamjenu mobilnog opisa"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Savjet: dodajte ?force_device=mobile u URL proizvoda za pregled mobilne varijante."
+
+msgid "Specifications (HTML)"
+msgstr "Specifikacije (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Omogući zamjenu kartice Specifikacije"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Izradite/zalijepite tablicu. Zebra-stil primjenjuje se automatski na stranici proizvoda."
+
+msgid "Download description from <COT>"
+msgstr "Preuzmi opis s <COT>"
+
+msgid "Search product"
+msgstr "Pretraži proizvod"
+
+msgid "Type name of product"
+msgstr "Upišite naziv proizvoda"
+
+msgid "Pick a product from suggestions"
+msgstr "Odaberite proizvod iz prijedloga"
+
+msgid "What to download"
+msgstr "Što preuzeti"
+
+msgid "Short description"
+msgstr "Kratki opis"
+
+msgid "Images/Thumbs"
+msgstr "Slike/Minijature"
+
+msgid "Download description"
+msgstr "Preuzmi opis"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Omogućite modul i postavite API token u postavkama."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Šalje zahtjev s Bearer API tokenom na content.original.trading."
+
+msgid "Sending request…"
+msgstr "Slanje zahtjeva…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Zahtjev je prihvaćen. Opis će se ažurirati nakon obrade."
+
+msgid "Error sending request."
+msgstr "Greška pri slanju zahtjeva."
+
+msgid "Could not connect to service."
+msgstr "Nije moguće povezati se sa servisom."
+
+msgid "Specifications"
+msgstr "Specifikacije"
+
+msgid "Enabled"
+msgstr "Omogućeno"

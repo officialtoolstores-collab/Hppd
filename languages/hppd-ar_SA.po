@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: ar_SA\n"
+"Language: ar_SA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "مزامنة صفحة المنتج HTML"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "مزامنة صفحة المنتج HTML والسمات"
+
+msgid "General"
+msgstr "عام"
+
+msgid "Languages"
+msgstr "اللغات"
+
+msgid "Incoming media"
+msgstr "الوسائط الواردة"
+
+msgid "Appearance"
+msgstr "المظهر"
+
+msgid "Specs zebra gray"
+msgstr "لون التعرّج الرمادي للمواصفات"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "API Token (Bearer)"
+msgstr "رمز API (Bearer)"
+
+msgid "Log level"
+msgstr "مستوى السجل"
+
+msgid "Module control language"
+msgstr "لغة التحكم للوحدة"
+
+msgid "Create short description"
+msgstr "إنشاء وصف قصير"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "توطين مقاطع الفيديو أيضًا (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "تنزيل المواصفات (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "تنزيل صور المنتج الرئيسية (تعيين أول صورة كصورة مميّزة)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "تنزيل الصورة الرئيسية للمنتج (أولى الصور كصورة مميّزة)"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Usage"
+msgstr "الاستخدام"
+
+msgid "Turns the module on/off."
+msgstr "تشغيل/إيقاف الوحدة."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "تُستخدم للطوابير والتحقق من الرمز. تُخزَّن محليًا في ووردبريس."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "اختر مستوى تفصيل سجلات الإضافة."
+
+msgid "Webhook endpoint"
+msgstr "نقطة نهاية Webhook"
+
+msgid "Copy"
+msgstr "نسخ"
+
+msgid "Copied"
+msgstr "تم النسخ"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "قدّم هذا الرابط للخدمة لاستلام التحديثات."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "اختر لغة التحكم للوحدة، وأي لغات المتجر تُقبل في التحديثات الواردة."
+
+msgid "Media localization options for incoming HTML."
+msgstr "خيارات توطين الوسائط لبيانات HTML الواردة."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "لغة الواجهة لمنطق الوحدة والتعيين الافتراضي."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "فعّلها فقط إذا كانت الاستضافة تسمح بتخزين ملفات الفيديو."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "قبول وتخزين HTML للمواصفات الجاهزة للعرض."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "عند توفّر الصور المصغّرة، اجعل الأولى مميّزة والبقية في المعرض."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "اختر اللون الرمادي الفاتح المستخدم لتعرّج الصفوف في تبويب المواصفات."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "سيطلب من الخدمة إنشاء وصف قصير من أهم ميزات المنتج."
+
+msgid "Tokens left"
+msgstr "الرموز المتبقية"
+
+msgid "Buy tokens"
+msgstr "شراء رموز"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "آخر 100 طلب مرسَل من هذا الموقع."
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Product"
+msgstr "المنتج"
+
+msgid "Server Product"
+msgstr "منتج الخادم"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "لا توجد طلبات بعد."
+
+msgid "Delivered"
+msgstr "تم التسليم"
+
+msgid "Processing"
+msgstr "قيد المعالجة"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "أوصاف الأجهزة (كمبيوتر/جوال) وأداة التحميل"
+
+msgid "Enable PC/Responsive description override"
+msgstr "تفعيل استبدال وصف الكمبيوتر/الاستجابة"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "نصيحة: أضف ‎?force_device=pc‎ إلى رابط المنتج لعرض نسخة الكمبيوتر."
+
+msgid "Enable Mobile description override"
+msgstr "تفعيل استبدال وصف الجوال"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "نصيحة: أضف ‎?force_device=mobile‎ إلى رابط المنتج لعرض نسخة الجوال."
+
+msgid "Specifications (HTML)"
+msgstr "المواصفات (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "تفعيل استبدال تبويب المواصفات"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "أنشئ/ألصق جدولًا. يتم تطبيق نمط التعرّج تلقائيًا في صفحة المنتج."
+
+msgid "Download description from <COT>"
+msgstr "تنزيل الوصف من <COT>"
+
+msgid "Search product"
+msgstr "ابحث عن منتج"
+
+msgid "Type name of product"
+msgstr "اكتب اسم المنتج"
+
+msgid "Pick a product from suggestions"
+msgstr "اختر منتجًا من الاقتراحات"
+
+msgid "What to download"
+msgstr "ما الذي تريد تنزيله"
+
+msgid "Short description"
+msgstr "وصف قصير"
+
+msgid "Images/Thumbs"
+msgstr "الصور/المصغّرات"
+
+msgid "Download description"
+msgstr "تنزيل الوصف"
+
+msgid "Enable module and set API Token in settings."
+msgstr "فعّل الوحدة واضبط رمز API في الإعدادات."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "يرسل طلبًا برمز Bearer إلى content.original.trading."
+
+msgid "Sending request…"
+msgstr "جارٍ إرسال الطلب…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "تم قبول الطلب. سيتحدّث الوصف بعد المعالجة."
+
+msgid "Error sending request."
+msgstr "خطأ في إرسال الطلب."
+
+msgid "Could not connect to service."
+msgstr "تعذّر الاتصال بالخدمة."
+
+msgid "Specifications"
+msgstr "المواصفات"
+
+msgid "Enabled"
+msgstr "مفعّل"

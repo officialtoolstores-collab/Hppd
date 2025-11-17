@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: et_EE\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML-tootelehe sünkroonimine"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML-tootelehe ja atribuutide sünkroonimine"
+
+msgid "General"
+msgstr "Üldine"
+
+msgid "Languages"
+msgstr "Keeled"
+
+msgid "Incoming media"
+msgstr "Sissetulev meedia"
+
+msgid "Appearance"
+msgstr "Välimus"
+
+msgid "Specs zebra gray"
+msgstr "Spetsifikatsioonide triibutuse hall"
+
+msgid "Status"
+msgstr "Olek"
+
+msgid "API Token (Bearer)"
+msgstr "API-märgis (Bearer)"
+
+msgid "Log level"
+msgstr "Logimise tase"
+
+msgid "Module control language"
+msgstr "Mooduli juhtkeel"
+
+msgid "Create short description"
+msgstr "Loo lühikirjeldus"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokaliseeri ka videod (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Laadi alla spetsifikatsioonid (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Laadi alla toote põhipildid (sea esimene pisipilt esiletooduks)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Laadi alla toote põhipilt (esimene pisipilt esiletooduks)"
+
+msgid "Settings"
+msgstr "Seaded"
+
+msgid "Usage"
+msgstr "Kasutus"
+
+msgid "Turns the module on/off."
+msgstr "Lülitab mooduli sisse/välja."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Kasutatakse järjekorra ja märgise kontrolliks. Salvestatakse WP-s kohapeal."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Vali, kui detailsed peaksid plugina logid olema."
+
+msgid "Webhook endpoint"
+msgstr "Veebihaagi lõpp-punkt"
+
+msgid "Copy"
+msgstr "Kopeeri"
+
+msgid "Copied"
+msgstr "Kopeeritud"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Uuenduste saamiseks anna see URL teenusele."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Vali mooduli juhtkeel ja milliseid poe keeli sissetulevates uuendustes aktsepteeritakse."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Sissetuleva HTML-i meedia lokaliseerimise valikud."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Mooduli loogika ja vaikevastenduse kasutajaliidese keel."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Luba ainult siis, kui sinu majutus lubab videofaile salvestada."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Võta vastu ja salvesta renderdamisvalmis spetsifikatsioonide HTML."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Kui pisipildid on saadaval, sea esimene esiletoodud pildiks ja ülejäänud galeriisse."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Vali helehall värv, mida kasutatakse spetsifikatsioonide vahekaardil triibureadeks."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "See palub teenusel luua lühikirjelduse olulisemate tooteomaduste põhjal."
+
+msgid "Tokens left"
+msgstr "Järelejäänud tokenid"
+
+msgid "Buy tokens"
+msgstr "Osta tokeneid"
+
+msgid "Refresh"
+msgstr "Värskenda"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Viimased 100 sellest saidist saadetud päringut."
+
+msgid "Date"
+msgstr "Kuupäev"
+
+msgid "Product"
+msgstr "Toode"
+
+msgid "Server Product"
+msgstr "Serveripoolne toode"
+
+msgid "Language"
+msgstr "Keel"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Päringuid pole veel."
+
+msgid "Delivered"
+msgstr "Tarnitud"
+
+msgid "Processing"
+msgstr "Töötlemisel"
+
+msgid "Failed"
+msgstr "Nurjus"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Seadmespetsiifilised kirjeldused (PC/mobiil) ja laadija"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Luba PC/responsiivse kirjelduse asendamine"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Vihje: lisa toote URL-i ?force_device=pc, et vaadata PC-varianti."
+
+msgid "Enable Mobile description override"
+msgstr "Luba mobiilikirjelduse asendamine"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Vihje: lisa toote URL-i ?force_device=mobile, et vaadata mobiilivarianti."
+
+msgid "Specifications (HTML)"
+msgstr "Spetsifikatsioonid (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Luba Spetsifikatsioonid-vahekaardi asendamine"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Koosta/kleebi tabel. Triibuline stiil rakendatakse tootelehel automaatselt."
+
+msgid "Download description from <COT>"
+msgstr "Laadi kirjeldus alla teenusest <COT>"
+
+msgid "Search product"
+msgstr "Otsi toodet"
+
+msgid "Type name of product"
+msgstr "Kirjuta toote nimi"
+
+msgid "Pick a product from suggestions"
+msgstr "Vali toode soovitustest"
+
+msgid "What to download"
+msgstr "Mida alla laadida"
+
+msgid "Short description"
+msgstr "Lühikirjeldus"
+
+msgid "Images/Thumbs"
+msgstr "Pildid/pisipildid"
+
+msgid "Download description"
+msgstr "Laadi kirjeldus alla"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Luba moodul ja määra API-märgis seadetes."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Saadab Bearer API-märgisega päringu aadressile content.original.trading."
+
+msgid "Sending request…"
+msgstr "Päringu saatmine…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Päring vastu võetud. Kirjeldus uueneb pärast töötlemist."
+
+msgid "Error sending request."
+msgstr "Viga päringu saatmisel."
+
+msgid "Could not connect to service."
+msgstr "Teenusega ei õnnestunud ühendust luua."
+
+msgid "Specifications"
+msgstr "Spetsifikatsioonid"
+
+msgid "Enabled"
+msgstr "Lubatud"

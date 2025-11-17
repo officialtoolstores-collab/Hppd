@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: lv_LV\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : (n!=0 ? 1 : 2));\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML produkta lapas sinhronizācija"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML produkta lapas un atribūtu sinhronizācija"
+
+msgid "General"
+msgstr "Vispārīgi"
+
+msgid "Languages"
+msgstr "Valodas"
+
+msgid "Incoming media"
+msgstr "Ienākošā multivide"
+
+msgid "Appearance"
+msgstr "Izskats"
+
+msgid "Specs zebra gray"
+msgstr "Specifikāciju \"zebras\" pelēkā krāsa"
+
+msgid "Status"
+msgstr "Statuss"
+
+msgid "API Token (Bearer)"
+msgstr "API marķieris (Bearer)"
+
+msgid "Log level"
+msgstr "Žurnāla līmenis"
+
+msgid "Module control language"
+msgstr "Moduļa vadības valoda"
+
+msgid "Create short description"
+msgstr "Izveidot īsu aprakstu"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokalizēt arī video (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Lejupielādēt specifikācijas (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Lejupielādēt galvenos produkta attēlus (pirmo iestatīt kā izcelto)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Lejupielādēt galveno produkta attēlu (pirmo iestatīt kā izcelto)"
+
+msgid "Settings"
+msgstr "Iestatījumi"
+
+msgid "Usage"
+msgstr "Izmantošana"
+
+msgid "Turns the module on/off."
+msgstr "Ieslēdz/izslēdz moduli."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Izmantots rindas apstrādei un marķiera pārbaudēm. Glabājas lokāli WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Izvēlieties, cik detalizētiem jābūt spraudņa žurnāliem."
+
+msgid "Webhook endpoint"
+msgstr "Webhook gala punkts"
+
+msgid "Copy"
+msgstr "Kopēt"
+
+msgid "Copied"
+msgstr "Nokopēts"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Lai saņemtu atjauninājumus, norādiet šo URL pakalpojumam."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Atlasiet moduļa vadības valodu un kuras veikala valodas pieņemt ienākošajos atjauninājumos."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Ienākošā HTML multivides lokalizācijas iestatījumi."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Saskarnes valoda moduļa loģikai un noklusētajai atbilstībai."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Ieslēdziet tikai tad, ja jūsu hostings atļauj glabāt video failus."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Pieņemt un saglabāt gatavu attēlošanai specifikāciju HTML."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Ja ir miniattēli, pirmo iestatīt kā izcelto, pārējos — galerijā."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Izvēlieties gaiši pelēko krāsu, ko izmantot \"zebras\" rindām cilnē \"Specifikācijas\"."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Tas lūgs pakalpojumam izveidot īsu aprakstu no svarīgākajām produkta īpašībām."
+
+msgid "Tokens left"
+msgstr "Atlikušie marķieri"
+
+msgid "Buy tokens"
+msgstr "Iegādāties marķierus"
+
+msgid "Refresh"
+msgstr "Atsvaidzināt"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Pēdējie 100 pieprasījumi, kas nosūtīti no šīs vietnes."
+
+msgid "Date"
+msgstr "Datums"
+
+msgid "Product"
+msgstr "Produkts"
+
+msgid "Server Product"
+msgstr "Servera produkts"
+
+msgid "Language"
+msgstr "Valoda"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Vēl nav pieprasījumu."
+
+msgid "Delivered"
+msgstr "Piegādāts"
+
+msgid "Processing"
+msgstr "Apstrādē"
+
+msgid "Failed"
+msgstr "Neizdevās"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Ierīču apraksti (PC / mobilais) un ielādētājs"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Ieslēgt PC/responsīvā apraksta aizstāšanu"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Padoms: pievienojiet produkta URL parametru ?force_device=pc, lai priekšskatītu PC variantu."
+
+msgid "Enable Mobile description override"
+msgstr "Ieslēgt mobilā apraksta aizstāšanu"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Padoms: pievienojiet produkta URL parametru ?force_device=mobile, lai priekšskatītu mobilā varianta versiju."
+
+msgid "Specifications (HTML)"
+msgstr "Specifikācijas (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Ieslēgt \"Specifikācijas\" cilnes aizstāšanu"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Izveidojiet/ielīmējiet tabulu. \"Zebras\" stils produkta lapā tiek piemērots automātiski."
+
+msgid "Download description from <COT>"
+msgstr "Lejupielādēt aprakstu no <COT>"
+
+msgid "Search product"
+msgstr "Meklēt produktu"
+
+msgid "Type name of product"
+msgstr "Ierakstiet produkta nosaukumu"
+
+msgid "Pick a product from suggestions"
+msgstr "Izvēlieties produktu no ieteikumiem"
+
+msgid "What to download"
+msgstr "Ko lejupielādēt"
+
+msgid "Short description"
+msgstr "Īss apraksts"
+
+msgid "Images/Thumbs"
+msgstr "Attēli/miniattēli"
+
+msgid "Download description"
+msgstr "Lejupielādēt aprakstu"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Ieslēdziet moduli un iestatījumos norādiet API marķieri."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Sūta pieprasījumu ar Bearer API marķieri uz content.original.trading."
+
+msgid "Sending request…"
+msgstr "Sūta pieprasījumu…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Pieprasījums pieņemts. Apraksts tiks atjaunots pēc apstrādes."
+
+msgid "Error sending request."
+msgstr "Kļūda, sūtot pieprasījumu."
+
+msgid "Could not connect to service."
+msgstr "Neizdevās izveidot savienojumu ar pakalpojumu."
+
+msgid "Specifications"
+msgstr "Specifikācijas"
+
+msgid "Enabled"
+msgstr "Ieslēgts"

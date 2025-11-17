@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: el_GR\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Συγχρονισμός σελίδας προϊόντος HTML"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Συγχρονισμός σελίδας προϊόντος HTML & γνωρισμάτων"
+
+msgid "General"
+msgstr "Γενικά"
+
+msgid "Languages"
+msgstr "Γλώσσες"
+
+msgid "Incoming media"
+msgstr "Εισερχόμενα πολυμέσα"
+
+msgid "Appearance"
+msgstr "Εμφάνιση"
+
+msgid "Specs zebra gray"
+msgstr "Γκρι ζέβρας (Προδιαγραφές)"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "API Token (Bearer)"
+msgstr "Διακριτικό API (Bearer)"
+
+msgid "Log level"
+msgstr "Επίπεδο καταγραφής"
+
+msgid "Module control language"
+msgstr "Γλώσσα ελέγχου μονάδας"
+
+msgid "Create short description"
+msgstr "Δημιουργία σύντομης περιγραφής"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Να γίνεται επίσης εντοπιοποίηση βίντεο (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Λήψη προδιαγραφών (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Λήψη κύριων εικόνων προϊόντος (ορίζοντας την πρώτη ως προβεβλημένη)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Λήψη κύριας εικόνας προϊόντος (η πρώτη μικρογραφία ως προβεβλημένη)"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Usage"
+msgstr "Χρήση"
+
+msgid "Turns the module on/off."
+msgstr "Ενεργοποιεί/απενεργοποιεί τη μονάδα."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Χρησιμοποιείται για ουρές και ελέγχους διακριτικών. Αποθηκεύεται τοπικά στο WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Επιλέξτε πόσο αναλυτικά θα είναι τα αρχεία καταγραφής του πρόσθετου."
+
+msgid "Webhook endpoint"
+msgstr "Σημείο τερματισμού webhook"
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Δώστε αυτήν τη διεύθυνση URL στην υπηρεσία για να λαμβάνετε ενημερώσεις."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Επιλέξτε τη γλώσσα ελέγχου της μονάδας και ποιες γλώσσες καταστήματος γίνονται αποδεκτές στις εισερχόμενες ενημερώσεις."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Επιλογές εντοπιοποίησης πολυμέσων για εισερχόμενο HTML."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Γλώσσα διεπαφής για τη λογική της μονάδας και την προεπιλεγμένη αντιστοίχιση."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Ενεργοποιήστε μόνο αν το hosting σας επιτρέπει αποθήκευση αρχείων βίντεο."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Αποδοχή και αποθήκευση HTML προδιαγραφών έτοιμη για εμφάνιση."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Όταν υπάρχουν μικρογραφίες, ορίστε την πρώτη ως προβεβλημένη και τις υπόλοιπες στη συλλογή."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Επιλέξτε το ανοιχτό γκρι για τις εναλλασσόμενες σειρές στην καρτέλα Προδιαγραφές."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Θα ζητήσει από την υπηρεσία να δημιουργήσει σύντομη περιγραφή από τα σημαντικότερα χαρακτηριστικά."
+
+msgid "Tokens left"
+msgstr "Υπόλοιπο tokens"
+
+msgid "Buy tokens"
+msgstr "Αγορά tokens"
+
+msgid "Refresh"
+msgstr "Ανανέωση"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Τελευταία 100 αιτήματα που στάλθηκαν από αυτόν τον ιστότοπο."
+
+msgid "Date"
+msgstr "Ημερομηνία"
+
+msgid "Product"
+msgstr "Προϊόν"
+
+msgid "Server Product"
+msgstr "Προϊόν διακομιστή"
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Δεν υπάρχουν ακόμη αιτήματα."
+
+msgid "Delivered"
+msgstr "Παραδόθηκε"
+
+msgid "Processing"
+msgstr "Επεξεργασία"
+
+msgid "Failed"
+msgstr "Απέτυχε"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Περιγραφές συσκευής (PC/Κινητό) & Φορτωτής"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Ενεργοποίηση αντικατάστασης περιγραφής για PC/Responsive"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Συμβουλή: προσθέστε ?force_device=pc στη διεύθυνση του προϊόντος για προεπισκόπηση της έκδοσης PC."
+
+msgid "Enable Mobile description override"
+msgstr "Ενεργοποίηση αντικατάστασης περιγραφής για Κινητό"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Συμβουλή: προσθέστε ?force_device=mobile στη διεύθυνση του προϊόντος για προεπισκόπηση της έκδοσης κινητού."
+
+msgid "Specifications (HTML)"
+msgstr "Προδιαγραφές (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Ενεργοποίηση αντικατάστασης καρτέλας Προδιαγραφές"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Δημιουργήστε/επικολλήστε έναν πίνακα. Το στυλ «ζέβρα» εφαρμόζεται αυτόματα στη σελίδα προϊόντος."
+
+msgid "Download description from <COT>"
+msgstr "Λήψη περιγραφής από το <COT>"
+
+msgid "Search product"
+msgstr "Αναζήτηση προϊόντος"
+
+msgid "Type name of product"
+msgstr "Πληκτρολογήστε το όνομα του προϊόντος"
+
+msgid "Pick a product from suggestions"
+msgstr "Επιλέξτε προϊόν από τις προτάσεις"
+
+msgid "What to download"
+msgstr "Τι θα ληφθεί"
+
+msgid "Short description"
+msgstr "Σύντομη περιγραφή"
+
+msgid "Images/Thumbs"
+msgstr "Εικόνες/Μικρογραφίες"
+
+msgid "Download description"
+msgstr "Λήψη περιγραφής"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Ενεργοποιήστε τη μονάδα και ορίστε το API Token στις ρυθμίσεις."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Στέλνει αίτημα με Bearer API token στο content.original.trading."
+
+msgid "Sending request…"
+msgstr "Αποστολή αιτήματος…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Το αίτημα έγινε δεκτό. Η περιγραφή θα ενημερωθεί μετά την επεξεργασία."
+
+msgid "Error sending request."
+msgstr "Σφάλμα κατά την αποστολή του αιτήματος."
+
+msgid "Could not connect to service."
+msgstr "Δεν ήταν δυνατή η σύνδεση με την υπηρεσία."
+
+msgid "Specifications"
+msgstr "Προδιαγραφές"
+
+msgid "Enabled"
+msgstr "Ενεργοποιημένο"

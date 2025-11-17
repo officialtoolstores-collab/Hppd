@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: da_DK\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Synkronisering af HTML-produktside"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Synkronisering af HTML-produktside og attributter"
+
+msgid "General"
+msgstr "Generelt"
+
+msgid "Languages"
+msgstr "Sprog"
+
+msgid "Incoming media"
+msgstr "Indgående medier"
+
+msgid "Appearance"
+msgstr "Udseende"
+
+msgid "Specs zebra gray"
+msgstr "Zebra-grå for specifikationer"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "API Token (Bearer)"
+msgstr "API-token (Bearer)"
+
+msgid "Log level"
+msgstr "Logniveau"
+
+msgid "Module control language"
+msgstr "Modulets styresprog"
+
+msgid "Create short description"
+msgstr "Opret kort beskrivelse"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokaliser også videoer (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Download specifikationer (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Download produktets hovedbilleder (sæt første miniature som fremhævet)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Download hovedproduktbillede (første miniature som fremhævet)"
+
+msgid "Settings"
+msgstr "Indstillinger"
+
+msgid "Usage"
+msgstr "Forbrug"
+
+msgid "Turns the module on/off."
+msgstr "Slår modulet til/fra."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Bruges til køhåndtering og tokenkontrol. Gemmes lokalt i WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Vælg detaljeringsniveau for plugin-logfiler."
+
+msgid "Webhook endpoint"
+msgstr "Webhook-endpoint"
+
+msgid "Copy"
+msgstr "Kopiér"
+
+msgid "Copied"
+msgstr "Kopieret"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Giv denne URL til tjenesten for at modtage opdateringer."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Vælg modulets styresprog og hvilke butikssprog, der accepteres i indgående opdateringer."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Indstillinger for lokalisering af medier i indgående HTML."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "UI-sprog for modul-logik og standardmapping."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Aktivér kun, hvis dit webhotel tillader lagring af videofiler."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Accepter og gem HTML for specifikationer klar til visning."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Når der findes miniaturer, sættes den første som fremhævet og de øvrige i galleriet."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Vælg den lysegrå farve til zebra-rækker i fanen Specifikationer."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Beder tjenesten generere en kort beskrivelse ud fra de vigtigste produktegenskaber."
+
+msgid "Tokens left"
+msgstr "Resterende tokens"
+
+msgid "Buy tokens"
+msgstr "Køb tokens"
+
+msgid "Refresh"
+msgstr "Opdater"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Seneste 100 forespørgsler sendt fra dette websted."
+
+msgid "Date"
+msgstr "Dato"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Server Product"
+msgstr "Produkt på server"
+
+msgid "Language"
+msgstr "Sprog"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Ingen forespørgsler endnu."
+
+msgid "Delivered"
+msgstr "Leveret"
+
+msgid "Processing"
+msgstr "Behandler"
+
+msgid "Failed"
+msgstr "Mislykkedes"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Enhedsbeskrivelser (PC/mobil) og indlæser"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Aktivér tilsidesættelse af PC/responsiv beskrivelse"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Tip: tilføj ?force_device=pc til produkt-URL for at forhåndsvise PC-varianten."
+
+msgid "Enable Mobile description override"
+msgstr "Aktivér tilsidesættelse af mobilbeskrivelse"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Tip: tilføj ?force_device=mobile til produkt-URL for at forhåndsvise mobilvarianten."
+
+msgid "Specifications (HTML)"
+msgstr "Specifikationer (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Aktivér tilsidesættelse af fanen „Specifikationer“"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Opret/indsæt en tabel. Zebra-stil anvendes automatisk på produktsiden."
+
+msgid "Download description from <COT>"
+msgstr "Download beskrivelse fra <COT>"
+
+msgid "Search product"
+msgstr "Søg produkt"
+
+msgid "Type name of product"
+msgstr "Skriv produktnavn"
+
+msgid "Pick a product from suggestions"
+msgstr "Vælg et produkt fra forslagene"
+
+msgid "What to download"
+msgstr "Hvad skal downloades"
+
+msgid "Short description"
+msgstr "Kort beskrivelse"
+
+msgid "Images/Thumbs"
+msgstr "Billeder/miniaturer"
+
+msgid "Download description"
+msgstr "Download beskrivelse"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Aktivér modulet og angiv API-token i indstillingerne."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Sender en forespørgsel med Bearer API-token til content.original.trading."
+
+msgid "Sending request…"
+msgstr "Sender forespørgsel…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Forespørgsel accepteret. Beskrivelsen opdateres efter behandling."
+
+msgid "Error sending request."
+msgstr "Fejl ved afsendelse af forespørgsel."
+
+msgid "Could not connect to service."
+msgstr "Kunne ikke oprette forbindelse til tjenesten."
+
+msgid "Specifications"
+msgstr "Specifikationer"
+
+msgid "Enabled"
+msgstr "Aktiveret"

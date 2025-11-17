@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: ro_RO\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1?0:(n==0 || (n%100>=2 && n%100<=19))?1:2);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Sincronizare Pagină de Produs HTML"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Sincronizare Pagină de Produs HTML și Atribute"
+
+msgid "General"
+msgstr "General"
+
+msgid "Languages"
+msgstr "Limbi"
+
+msgid "Incoming media"
+msgstr "Media primită"
+
+msgid "Appearance"
+msgstr "Aspect"
+
+msgid "Specs zebra gray"
+msgstr "Gri „zebră” pentru specificații"
+
+msgid "Status"
+msgstr "Stare"
+
+msgid "API Token (Bearer)"
+msgstr "Token API (Bearer)"
+
+msgid "Log level"
+msgstr "Nivel de jurnalizare"
+
+msgid "Module control language"
+msgstr "Limba de control a modulului"
+
+msgid "Create short description"
+msgstr "Creează descriere scurtă"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Localizează și videoclipurile (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Descarcă Specificații (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Descarcă imaginile principale ale produsului (setează prima miniatură ca evidențiată)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Descarcă imaginea principală a produsului (prima miniatură ca evidențiată)"
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "Usage"
+msgstr "Utilizare"
+
+msgid "Turns the module on/off."
+msgstr "Activează/dezactivează modulul."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Folosit pentru coadă și verificarea tokenului. Stocat local în WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Alege nivelul de detaliu al jurnalelor pluginului."
+
+msgid "Webhook endpoint"
+msgstr "Punct final (endpoint) Webhook"
+
+msgid "Copy"
+msgstr "Copiază"
+
+msgid "Copied"
+msgstr "Copiat"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Furnizează acest URL serviciului pentru a primi actualizări."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Selectează limba de control a modulului și ce limbi ale magazinului sunt acceptate în actualizările primite."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Opțiuni de localizare media pentru HTML-ul primit."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Limba interfeței pentru logica modulului și maparea implicită."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Activează doar dacă găzduirea permite stocarea fișierelor video."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Acceptă și stochează HTML de specificații gata de afișat."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Dacă sunt furnizate miniaturi, setează-o pe prima ca evidențiată și pe celelalte în galerie."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Alege nuanța de gri folosită pentru rândurile „zebră” în fila Specificații."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Aceasta va cere serviciului să genereze o descriere scurtă din cele mai importante caracteristici ale produsului."
+
+msgid "Tokens left"
+msgstr "Tokenuri rămase"
+
+msgid "Buy tokens"
+msgstr "Cumpără tokenuri"
+
+msgid "Refresh"
+msgstr "Reîmprospătează"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Ultimele 100 de cereri trimise de pe acest site."
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Product"
+msgstr "Produs"
+
+msgid "Server Product"
+msgstr "Produs pe server"
+
+msgid "Language"
+msgstr "Limbă"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Nicio cerere deocamdată."
+
+msgid "Delivered"
+msgstr "Livrat"
+
+msgid "Processing"
+msgstr "În procesare"
+
+msgid "Failed"
+msgstr "Eșuat"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Descrieri pe dispozitive (PC/Mobil) și încărcător"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Activează suprascrierea descrierii pentru PC/Responsive"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Sfat: adaugă ?force_device=pc la URL-ul produsului pentru a previzualiza varianta PC."
+
+msgid "Enable Mobile description override"
+msgstr "Activează suprascrierea descrierii pentru Mobil"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Sfat: adaugă ?force_device=mobile la URL-ul produsului pentru a previzualiza varianta mobilă."
+
+msgid "Specifications (HTML)"
+msgstr "Specificații (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Activează suprascrierea filei Specificații"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Construiește/lipește un tabel. Stilul „zebră” se aplică automat pe pagina produsului."
+
+msgid "Download description from <COT>"
+msgstr "Descarcă descrierea de la <COT>"
+
+msgid "Search product"
+msgstr "Caută produs"
+
+msgid "Type name of product"
+msgstr "Tastează numele produsului"
+
+msgid "Pick a product from suggestions"
+msgstr "Alege un produs din sugestii"
+
+msgid "What to download"
+msgstr "Ce să descarci"
+
+msgid "Short description"
+msgstr "Descriere scurtă"
+
+msgid "Images/Thumbs"
+msgstr "Imagini/Miniaturi"
+
+msgid "Download description"
+msgstr "Descarcă descrierea"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Activează modulul și setează tokenul API în setări."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Trimite o cerere cu token Bearer către content.original.trading."
+
+msgid "Sending request…"
+msgstr "Se trimite cererea…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Cerere acceptată. Descrierea va fi actualizată după procesare."
+
+msgid "Error sending request."
+msgstr "Eroare la trimiterea cererii."
+
+msgid "Could not connect to service."
+msgstr "Nu s-a putut conecta la serviciu."
+
+msgid "Specifications"
+msgstr "Specificații"
+
+msgid "Enabled"
+msgstr "Activat"

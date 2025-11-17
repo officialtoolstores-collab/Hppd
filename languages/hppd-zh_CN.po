@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML 产品页面同步"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML 产品页面与属性同步"
+
+msgid "General"
+msgstr "常规"
+
+msgid "Languages"
+msgstr "语言"
+
+msgid "Incoming media"
+msgstr "传入媒体"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Specs zebra gray"
+msgstr "规格斑马条纹灰色"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "API Token (Bearer)"
+msgstr "API 令牌（Bearer）"
+
+msgid "Log level"
+msgstr "日志级别"
+
+msgid "Module control language"
+msgstr "模块控制语言"
+
+msgid "Create short description"
+msgstr "创建简短描述"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "同时本地化视频（mp4/webm/mov/m4v）"
+
+msgid "Download Specifications (HTML)"
+msgstr "下载规格（HTML）"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "下载产品主图（将第一张缩略图设为特色图）"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "下载产品主图（第一张缩略图设为特色图）"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Usage"
+msgstr "使用情况"
+
+msgid "Turns the module on/off."
+msgstr "开启/关闭模块。"
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "用于排队与令牌校验。保存在 WordPress 本地。"
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "选择插件日志的详细程度。"
+
+msgid "Webhook endpoint"
+msgstr "Webhook 端点"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "将此 URL 提供给服务以接收更新。"
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "选择模块的控制语言，并设置传入更新可接受的商店语言。"
+
+msgid "Media localization options for incoming HTML."
+msgstr "传入 HTML 的媒体本地化选项。"
+
+msgid "UI language for the module logic & default mapping."
+msgstr "模块逻辑与默认映射的界面语言。"
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "仅在主机允许存储视频文件时启用。"
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "接受并存储可直接渲染的规格 HTML。"
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "提供缩略图时，将第一张设为特色图，其余加入图库。"
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "选择在“规格”选项卡斑马行中使用的浅灰色。"
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "这将请求服务根据产品的关键特性生成简短描述。"
+
+msgid "Tokens left"
+msgstr "剩余令牌"
+
+msgid "Buy tokens"
+msgstr "购买令牌"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "本站最近发送的 100 个请求。"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Product"
+msgstr "产品"
+
+msgid "Server Product"
+msgstr "服务器端产品"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "尚无请求。"
+
+msgid "Delivered"
+msgstr "已送达"
+
+msgid "Processing"
+msgstr "处理中"
+
+msgid "Failed"
+msgstr "失败"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "设备描述（PC/移动）与下载器"
+
+msgid "Enable PC/Responsive description override"
+msgstr "启用 PC/响应式描述覆盖"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "提示：在产品 URL 后添加 ?force_device=pc 可预览 PC 版本。"
+
+msgid "Enable Mobile description override"
+msgstr "启用移动端描述覆盖"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "提示：在产品 URL 后添加 ?force_device=mobile 可预览移动版本。"
+
+msgid "Specifications (HTML)"
+msgstr "规格（HTML）"
+
+msgid "Enable Specifications tab override"
+msgstr "启用“规格”选项卡覆盖"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "构建/粘贴一个表格。产品页会自动应用斑马样式."
+
+msgid "Download description from <COT>"
+msgstr "从 <COT> 下载描述"
+
+msgid "Search product"
+msgstr "搜索产品"
+
+msgid "Type name of product"
+msgstr "输入产品名称"
+
+msgid "Pick a product from suggestions"
+msgstr "从建议中选择产品"
+
+msgid "What to download"
+msgstr "要下载的内容"
+
+msgid "Short description"
+msgstr "简短描述"
+
+msgid "Images/Thumbs"
+msgstr "图片/缩略图"
+
+msgid "Download description"
+msgstr "下载描述"
+
+msgid "Enable module and set API Token in settings."
+msgstr "请在设置中启用模块并填写 API 令牌。"
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "向 content.original.trading 发送带 Bearer API 令牌的请求。"
+
+msgid "Sending request…"
+msgstr "正在发送请求…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "请求已接受。处理完成后描述将更新。"
+
+msgid "Error sending request."
+msgstr "发送请求时出错。"
+
+msgid "Could not connect to service."
+msgstr "无法连接到服务。"
+
+msgid "Specifications"
+msgstr "规格"
+
+msgid "Enabled"
+msgstr "已启用"

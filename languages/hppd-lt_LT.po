@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: lt_LT\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=9 && (n%100<11 || n%100>19) ? 1 : 2);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "HTML produkto puslapio sinchronizavimas"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "HTML produkto puslapio ir atributų sinchronizavimas"
+
+msgid "General"
+msgstr "Bendra"
+
+msgid "Languages"
+msgstr "Kalbos"
+
+msgid "Incoming media"
+msgstr "Įeinanti medija"
+
+msgid "Appearance"
+msgstr "Išvaizda"
+
+msgid "Specs zebra gray"
+msgstr "Specifikacijų „zebro“ pilka"
+
+msgid "Status"
+msgstr "Būsena"
+
+msgid "API Token (Bearer)"
+msgstr "API raktas (Bearer)"
+
+msgid "Log level"
+msgstr "Žurnalo lygis"
+
+msgid "Module control language"
+msgstr "Modulio valdymo kalba"
+
+msgid "Create short description"
+msgstr "Sukurti trumpą aprašą"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Taip pat lokalizuoti vaizdo įrašus (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Atsisiųsti specifikacijas (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Atsisiųsti pagrindines produkto nuotraukas (pirmą miniatiūrą nustatyti kaip pagrindinę)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Atsisiųsti pagrindinę produkto nuotrauką (pirma miniatiūra kaip pagrindinė)"
+
+msgid "Settings"
+msgstr "Nustatymai"
+
+msgid "Usage"
+msgstr "Naudojimas"
+
+msgid "Turns the module on/off."
+msgstr "Įjungia/išjungia modulį."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Naudojamas eilių tvarkymui ir raktų tikrinimui. Saugojama lokaliai WP."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Pasirinkite, koks išsamus turėtų būti įskiepio žurnalas."
+
+msgid "Webhook endpoint"
+msgstr "Webhook adresas"
+
+msgid "Copy"
+msgstr "Kopijuoti"
+
+msgid "Copied"
+msgstr "Nukopijuota"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Pateikite šį URL paslaugai, kad gautumėte atnaujinimus."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Pasirinkite modulio valdymo kalbą ir kurių parduotuvės kalbų atnaujinimai bus priimami."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Įeinančio HTML medijos lokalizavimo parinktys."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Naudotojo sąsajos kalba modulio logikai ir numatytajai susiejimo schemai."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Įjunkite tik jei jūsų talpinimas leidžia saugoti vaizdo įrašus."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Priimti ir saugoti paruoštą rodyti specifikacijų HTML."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Jei pateikiamos miniatiūros, pirmą nustatyti kaip pagrindinę, o kitas įdėti į galeriją."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Pasirinkite šviesiai pilką spalvą, naudojamą „zebro“ eilutėms skiltyje „Specifikacijos“."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Tai paprašys paslaugos sugeneruoti trumpą aprašą iš svarbiausių produkto savybių."
+
+msgid "Tokens left"
+msgstr "Likę žetonai"
+
+msgid "Buy tokens"
+msgstr "Įsigyti žetonų"
+
+msgid "Refresh"
+msgstr "Atnaujinti"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Paskutinės 100 iš šios svetainės išsiųstų užklausų."
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Product"
+msgstr "Produktas"
+
+msgid "Server Product"
+msgstr "Serverio produktas"
+
+msgid "Language"
+msgstr "Kalba"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Kol kas nėra užklausų."
+
+msgid "Delivered"
+msgstr "Pristatyta"
+
+msgid "Processing"
+msgstr "Apdorojama"
+
+msgid "Failed"
+msgstr "Nepavyko"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Įrenginių aprašai (PC / mobilusis) ir įkėlėjas"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Įjungti PC/adaptyvaus aprašo pakeitimą"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Patarimas: pridėkite ?force_device=pc prie produkto URL, kad peržiūrėtumėte PC variantą."
+
+msgid "Enable Mobile description override"
+msgstr "Įjungti mobiliojo aprašo pakeitimą"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Patarimas: pridėkite ?force_device=mobile prie produkto URL, kad peržiūrėtumėte mobilųjį variantą."
+
+msgid "Specifications (HTML)"
+msgstr "Specifikacijos (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Įjungti „Specifikacijos“ skirtuko pakeitimą"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Sukurkite arba įklijuokite lentelę. „Zebro“ stilius produkto puslapyje taikomas automatiškai."
+
+msgid "Download description from <COT>"
+msgstr "Atsisiųsti aprašą iš <COT>"
+
+msgid "Search product"
+msgstr "Ieškoti produkto"
+
+msgid "Type name of product"
+msgstr "Įveskite produkto pavadinimą"
+
+msgid "Pick a product from suggestions"
+msgstr "Pasirinkite produktą iš siūlomų variantų"
+
+msgid "What to download"
+msgstr "Ką atsisiųsti"
+
+msgid "Short description"
+msgstr "Trumpas aprašas"
+
+msgid "Images/Thumbs"
+msgstr "Paveikslėliai/miniatiūros"
+
+msgid "Download description"
+msgstr "Atsisiųsti aprašą"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Įjunkite modulį ir nustatykite API raktą nustatymuose."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Siunčia užklausą su Bearer API raktu į content.original.trading."
+
+msgid "Sending request…"
+msgstr "Siunčiama užklausa…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Užklausa priimta. Aprašas bus atnaujintas po apdorojimo."
+
+msgid "Error sending request."
+msgstr "Klaida siunčiant užklausą."
+
+msgid "Could not connect to service."
+msgstr "Nepavyko prisijungti prie paslaugos."
+
+msgid "Specifications"
+msgstr "Specifikacijos"
+
+msgid "Enabled"
+msgstr "Įjungta"

@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: hppd 1.8.0\n"
+"POT-Creation-Date: 2025-09-24 11:19:48+0000\n"
+"PO-Revision-Date: 2025-10-24 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: sv_SE\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "HTML Product Page SYNC"
+msgstr "Synkronisering av HTML-produktsida"
+
+msgid "HTML Product Page & Attributes Sync"
+msgstr "Synkronisering av HTML-produktsida och attribut"
+
+msgid "General"
+msgstr "Allmänt"
+
+msgid "Languages"
+msgstr "Språk"
+
+msgid "Incoming media"
+msgstr "Inkommande media"
+
+msgid "Appearance"
+msgstr "Utseende"
+
+msgid "Specs zebra gray"
+msgstr "Grå zebrarad för specifikationer"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "API Token (Bearer)"
+msgstr "API-token (Bearer)"
+
+msgid "Log level"
+msgstr "Loggnivå"
+
+msgid "Module control language"
+msgstr "Modulens kontrollspråk"
+
+msgid "Create short description"
+msgstr "Skapa kort beskrivning"
+
+msgid "Also localize videos (mp4/webm/mov/m4v)"
+msgstr "Lokalisera även videor (mp4/webm/mov/m4v)"
+
+msgid "Download Specifications (HTML)"
+msgstr "Hämta specifikationer (HTML)"
+
+msgid "Download main product images (Set the first thumb as featured)"
+msgstr "Hämta huvudbilder för produkten (ställ in första miniatyren som utvald)"
+
+msgid "Download main product image (first thumb as featured)"
+msgstr "Hämta huvudbild för produkten (första miniatyren som utvald)"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "Turns the module on/off."
+msgstr "Slår på/av modulen."
+
+msgid "Used for queueing and token checks. Stored locally in WP."
+msgstr "Används för köhantering och tokenkontroller. Lagrad lokalt i WordPress."
+
+msgid "Choose how verbose the plugin logs should be."
+msgstr "Välj hur detaljerade pluginets loggar ska vara."
+
+msgid "Webhook endpoint"
+msgstr "Webhook-slutpunkt"
+
+msgid "Copy"
+msgstr "Kopiera"
+
+msgid "Copied"
+msgstr "Kopierat"
+
+msgid "Provide this URL to the service to receive updates."
+msgstr "Lämna den här URL:en till tjänsten för att få uppdateringar."
+
+msgid "Select the module control language, and which store languages are accepted in incoming updates."
+msgstr "Välj modulens kontrollspråk och vilka butiksspråk som accepteras i inkommande uppdateringar."
+
+msgid "Media localization options for incoming HTML."
+msgstr "Alternativ för medialokalisering i inkommande HTML."
+
+msgid "UI language for the module logic & default mapping."
+msgstr "Språk för modulens logik och standardmappning."
+
+msgid "Enable only if your hosting allows storing video files."
+msgstr "Aktivera endast om ditt webbhotell tillåter lagring av videofiler."
+
+msgid "Accept and store ready-to-render specifications HTML."
+msgstr "Acceptera och spara HTML för specifikationer, redo att renderas."
+
+msgid "When thumbs are provided, set the first as featured and others in gallery."
+msgstr "Om miniatyrer finns sätter du den första som utvald och lägger övriga i galleriet."
+
+msgid "Choose the light gray color used for zebra rows in the Specifications tab."
+msgstr "Välj den ljusgrå färgen som används för zebrarader på fliken Specifikationer."
+
+msgid "This will ask the service to generate a short description from the most important product features."
+msgstr "Detta ber tjänsten att generera en kort beskrivning utifrån de viktigaste produktfunktionerna."
+
+msgid "Tokens left"
+msgstr "Återstående tokens"
+
+msgid "Buy tokens"
+msgstr "Köp tokens"
+
+msgid "Refresh"
+msgstr "Uppdatera"
+
+msgid "Latest 100 requests sent from this site."
+msgstr "Senaste 100 begärandena som skickats från denna webbplats."
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Server Product"
+msgstr "Serverprodukt"
+
+msgid "Language"
+msgstr "Språk"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "No requests yet."
+msgstr "Inga begäranden ännu."
+
+msgid "Delivered"
+msgstr "Levererad"
+
+msgid "Processing"
+msgstr "Bearbetas"
+
+msgid "Failed"
+msgstr "Misslyckades"
+
+msgid "Device Descriptions (PC / Mobile) & Loader"
+msgstr "Enhetsbeskrivningar (PC/mobil) och hämtverktyg"
+
+msgid "Enable PC/Responsive description override"
+msgstr "Aktivera överskrivning av PC/responsiv beskrivning"
+
+msgid "Tip: add ?force_device=pc to product URL to preview PC variant."
+msgstr "Tips: lägg till ?force_device=pc i produktens URL för att förhandsvisa PC-varianten."
+
+msgid "Enable Mobile description override"
+msgstr "Aktivera överskrivning av mobilbeskrivning"
+
+msgid "Tip: add ?force_device=mobile to product URL to preview mobile variant."
+msgstr "Tips: lägg till ?force_device=mobile i produktens URL för att förhandsvisa mobilvarianten."
+
+msgid "Specifications (HTML)"
+msgstr "Specifikationer (HTML)"
+
+msgid "Enable Specifications tab override"
+msgstr "Aktivera överskrivning av fliken Specifikationer"
+
+msgid "Build/paste a table. Zebra styling is applied automatically on the product page."
+msgstr "Skapa/klistra in en tabell. Zebrarandning tillämpas automatiskt på produktsidan."
+
+msgid "Download description from <COT>"
+msgstr "Hämta beskrivning från <COT>"
+
+msgid "Search product"
+msgstr "Sök produkt"
+
+msgid "Type name of product"
+msgstr "Skriv produktens namn"
+
+msgid "Pick a product from suggestions"
+msgstr "Välj en produkt från förslagen"
+
+msgid "What to download"
+msgstr "Vad ska hämtas"
+
+msgid "Short description"
+msgstr "Kort beskrivning"
+
+msgid "Images/Thumbs"
+msgstr "Bilder/Miniatyrer"
+
+msgid "Download description"
+msgstr "Hämta beskrivning"
+
+msgid "Enable module and set API Token in settings."
+msgstr "Aktivera modulen och ange API-token i inställningarna."
+
+msgid "Sends a request with Bearer API token to content.original.trading."
+msgstr "Skickar en begäran med Bearer-API-token till content.original.trading."
+
+msgid "Sending request…"
+msgstr "Skickar begäran…"
+
+msgid "Request accepted. Description will update after processing."
+msgstr "Begäran accepterad. Beskrivningen uppdateras efter bearbetning."
+
+msgid "Error sending request."
+msgstr "Fel vid sändning av begäran."
+
+msgid "Could not connect to service."
+msgstr "Kunde inte ansluta till tjänsten."
+
+msgid "Specifications"
+msgstr "Specifikationer"
+
+msgid "Enabled"
+msgstr "Aktiverad"
